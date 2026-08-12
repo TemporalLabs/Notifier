@@ -1,0 +1,58 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Notifier.NotificationWindow"
+        Width="450" Height="250"
+        SystemDecorations="None"
+        Background="Transparent"
+        TransparencyLevelHint="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        CanResize="False"
+        ShowActivated="False"
+        Title="Notification">
+
+  <!-- Layout mirrors the WPF NotificationWindow.xaml so the two platforms look the same. -->
+  <Border Background="White" CornerRadius="12" Margin="10" BorderBrush="#444" BorderThickness="1">
+    <Grid ColumnDefinitions="120,*" RowDefinitions="*,35">
+
+      <!-- Coloured panel; brush and icon are set per NotificationType in code-behind. -->
+      <Border x:Name="LeftSection" Grid.Column="0" Grid.Row="0" Grid.RowSpan="2"
+              Background="#2F80ED" CornerRadius="12,0,0,0">
+        <Viewbox Margin="20" Stretch="Uniform">
+          <Image x:Name="IconImage" />
+        </Viewbox>
+      </Border>
+
+      <StackPanel Grid.Column="1" Grid.Row="0" Margin="16,16,16,8">
+        <TextBlock x:Name="TitleText"
+                   FontSize="28" FontWeight="Bold" Foreground="#1D1D1D"
+                   TextWrapping="Wrap" />
+        <TextBlock x:Name="MessageText"
+                   FontSize="12" Margin="0,8,0,0" Foreground="#777"
+                   TextWrapping="Wrap" />
+      </StackPanel>
+
+      <Button x:Name="CloseButton"
+              Grid.Column="1" Grid.Row="0"
+              Content="&#x2715;" Width="24" Height="24" FontSize="12"
+              Background="Transparent" BorderThickness="0" Foreground="#888"
+              Padding="0"
+              HorizontalAlignment="Right" VerticalAlignment="Top"
+              HorizontalContentAlignment="Center" VerticalContentAlignment="Center"
+              Margin="0,8,8,0"
+              Click="Close_Click" />
+
+      <DockPanel x:Name="Footer" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
+                 Background="#1A2E57" Height="35">
+        <TextBlock Text="iraje" DockPanel.Dock="Left"
+                   FontSize="14" Foreground="White" FontStyle="Italic"
+                   Margin="10,0" VerticalAlignment="Center" />
+        <TextBlock Text="Iraje Endpoint Privilege Manager" DockPanel.Dock="Right"
+                   FontSize="12" Foreground="White"
+                   Margin="0,0,10,0" VerticalAlignment="Center"
+                   HorizontalAlignment="Right" />
+      </DockPanel>
+
+    </Grid>
+  </Border>
+</Window>

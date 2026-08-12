@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- net8.0 only. A ProjectReference to the multi-targeted Notifier resolves to its
+         net8.0 (Avalonia) output and builds ONLY that TFM, so this probe never drags the
+         WPF target framework into a macOS build. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Notifier.Probe</RootNamespace>
+    <AssemblyName>Notifier.Probe</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Notifier\Notifier.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The probe plays the role of the HOST application: on macOS the host owns the main
+         thread and supplies the theme, so it needs Avalonia directly. -->
+    <PackageReference Include="Avalonia" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.3" />
+  </ItemGroup>
+
+</Project>

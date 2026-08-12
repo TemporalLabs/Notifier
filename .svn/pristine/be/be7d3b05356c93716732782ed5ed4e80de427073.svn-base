@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\notificationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\notificationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\notificationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\notificationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\notifier.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\notifier.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\notificationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\notificationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|c:\\users\\vikas\\documents\\repositories\\dev\\notifier\\notifier\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{104A0F3E-41B0-46DE-A2E1-A60BD88F58E1}|Notifier\\Notifier.csproj|solutionrelative:notifier\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotificationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Notifier\\NotificationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationWindow.xaml.cs",
+              "RelativeToolTip": "Notifier\\NotificationWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T06:14:55.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Notifier.csproj",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\Notifier.csproj",
+              "RelativeDocumentMoniker": "Notifier\\Notifier.csproj",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\Notifier.csproj",
+              "RelativeToolTip": "Notifier\\Notifier.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-17T06:38:36.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationType.cs",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationType.cs",
+              "RelativeDocumentMoniker": "Notifier\\NotificationType.cs",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationType.cs",
+              "RelativeToolTip": "Notifier\\NotificationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T16:39:09.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotificationManager.cs",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationManager.cs",
+              "RelativeDocumentMoniker": "Notifier\\NotificationManager.cs",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationManager.cs",
+              "RelativeToolTip": "Notifier\\NotificationManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T06:45:49.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotificationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationWindow.xaml",
+              "RelativeDocumentMoniker": "Notifier\\NotificationWindow.xaml",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\NotificationWindow.xaml",
+              "RelativeToolTip": "Notifier\\NotificationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-17T06:39:43.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\Class1.cs",
+              "RelativeDocumentMoniker": "Notifier\\Class1.cs",
+              "ToolTip": "C:\\Users\\Vikas\\Documents\\repositories\\dev\\Notifier\\Notifier\\Class1.cs",
+              "RelativeToolTip": "Notifier\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T06:37:22.886Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

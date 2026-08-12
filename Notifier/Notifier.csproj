@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Multi-targeted deliberately.
+           net8.0-windows : the existing WPF implementation, UNCHANGED. This is what the
+                            shipping NotifyTray consumes, so it must not move.
+           net8.0         : a new Avalonia implementation for macOS (and Linux).
+         Plain net8.0 rather than net8.0-macos so the Avalonia build also runs on Windows,
+         which is the only way this code can be executed and tested before a Mac exists. -->
+    <TargetFrameworks>net8.0-windows;net8.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Notifier</RootNamespace>
+    <AssemblyName>Notifier</AssemblyName>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+
+  <!-- ============================ Windows / WPF ============================ -->
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0-windows'">
+    <!-- The Avalonia implementation must not compile into the WPF build. -->
+    <Compile Remove="Avalonia\**\*.cs" />
+    <None Remove="Avalonia\**\*.axaml" />
+
+    <None Remove="Assets\*.png" />
+    <Resource Include="Assets\*.png" />
+  </ItemGroup>
+
+  <!-- ======================= Non-Windows / Avalonia ======================== -->
+  <ItemGroup Condition="'$(TargetFramework)' != 'net8.0-windows'">
+    <!-- WPF sources are Windows-only and must not reach this build. -->
+    <Compile Remove="NotificationManager.cs" />
+    <Compile Remove="NotificationWindow.xaml.cs" />
+    <None Remove="NotificationWindow.xaml" />
+
+    <PackageReference Include="Avalonia" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Desktop" Version="11.2.3" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="11.2.3" />
+
+    <!-- Avalonia's equivalent of WPF's pack:// resources; loaded via avares:// URIs. -->
+    <AvaloniaResource Include="Assets\*.png" />
+  </ItemGroup>
+
+</Project>
