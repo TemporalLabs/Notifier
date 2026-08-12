@@ -14,3 +14,4 @@ TestResults/
 *.exe
 *.nupkg
 *.snupkg
+.svn/
