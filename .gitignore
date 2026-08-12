@@ -15,3 +15,5 @@ TestResults/
 *.nupkg
 *.snupkg
 .svn/
+
+*.lscache
