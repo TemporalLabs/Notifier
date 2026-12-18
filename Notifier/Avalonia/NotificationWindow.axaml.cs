@@ -69,6 +69,7 @@ public partial class NotificationWindow : Window
             NotificationType.Approved => (Color.FromRgb(52, 168, 83), "accept.png"),     // green
             NotificationType.Rejected => (Color.FromRgb(234, 67, 53), "reject.png"),     // red
             NotificationType.Info => (Color.FromRgb(251, 188, 4), "info.png"),           // yellow
+            NotificationType.Revoked => (Color.FromRgb(245, 124, 0), "reject.png"),      // orange (distinct from red Rejected)
             _ => (Color.FromRgb(66, 133, 244), "info.png"),
         };
 

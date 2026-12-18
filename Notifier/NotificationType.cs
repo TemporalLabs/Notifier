@@ -11,7 +11,8 @@ namespace Notifier
         MessageSent,
         Approved,
         Rejected,
-        Info
+        Info,
+        Revoked   // orange - access taken away (distinct from Rejected/red)
     }
 
 }

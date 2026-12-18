@@ -37,6 +37,10 @@ namespace Notifier
                     baseColor = Color.FromRgb(251, 188, 4); // Yellow
                     IconImage.Source = LoadIcon("info.png");
                     break;
+                case NotificationType.Revoked:
+                    baseColor = Color.FromRgb(245, 124, 0); // Orange (distinct from red Rejected)
+                    IconImage.Source = LoadIcon("reject.png");
+                    break;
             }
 
             LeftSection.Background = new SolidColorBrush(baseColor);
